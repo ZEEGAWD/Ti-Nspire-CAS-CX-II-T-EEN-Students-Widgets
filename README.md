@@ -12,7 +12,7 @@ This repository currently contains three applications. Each project has its own 
 
 ### 1. Circuit Solver
 
-**Branch:** [Circuit Solver](../../tree/Circuit_Solver)
+**Branch:** [ Circuit Solver ](../../tree/Circuit-Solver)
 
 A calculator application designed to help users design and solve electrical circuits.
 
@@ -28,7 +28,7 @@ A calculator application designed to help users design and solve electrical circ
 
 ### 2. Equation Solver
 
-**Branch:** [Equation Solver](../../tree/Equation_Solver)
+**Branch:** [ Equation Solver ](../../tree/Equation-Solver)
 
 An equation-solving application that goes beyond providing a final numerical answer. Its main purpose is to show the intermediate steps involved in solving a system of equations.
 
@@ -43,7 +43,7 @@ An equation-solving application that goes beyond providing a final numerical ans
 
 ### 3. Digital Circuit Solver
 
-**Branch:** [Digital Circuit Solver](../../tree/Digital_Circuit_Solver)
+**Branch:** [ Digital Circuit Solver ](../../tree/Digital-Circuit-Solver)
 
 An interactive application for designing, analysing and solving digital logic circuits.
 
